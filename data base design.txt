@@ -1,0 +1,28 @@
+Porject:
+Image
+Description
+Project Name
+Github link
+Live link ✅  
+
+Achievements:
+Heading
+Description  ✅
+
+Edication:
+Description
+10th, 12th, BCA
+passout year
+percentage
+university
+Board
+College ✅
+
+Skills:
+icon
+skill name
+
+Navbar(Optional):
+icon
+name
+route
